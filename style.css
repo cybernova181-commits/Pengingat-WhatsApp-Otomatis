@@ -1,0 +1,38 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f7f7f7;
+    color: #222;
+}
+
+.hero {
+    background: #0057b8;
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.cta {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 24px;
+    background: white;
+    color: #0057b8;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 8px;
+}
+
+.features, .contact {
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 8px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #ddd;
+}
